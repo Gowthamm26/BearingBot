@@ -1,0 +1,7 @@
+streamlit
+pinecone-client
+docling
+sentence-transformers
+numpy
+requests
+python-dotenv
